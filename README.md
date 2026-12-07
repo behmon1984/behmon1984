@@ -33,10 +33,11 @@ shortened before it reaches the model. Ships as an Alpine VM image. Go, Apache-2
 
 The code below is company or client work and stays private.
 
-- **LeakSense hardware simulator** (Strovela). Runs the real device firmware against
-  part and sensor models built from datasheets, fed with recorded data. Before any
-  board was made it found a power fault caused by a wrongly chosen part and three
-  errors in the signal-analysis algorithms.
+- **LeakSense hardware simulator** (Strovela). Checks the device design before the
+  hardware is built: the real firmware runs against part and sensor models derived
+  from datasheets, fed with real recorded data. So far it found a power fault caused
+  by a wrongly selected part, exposed three errors in the signal-analysis algorithms
+  through long-running model training, and changed one hardware design decision.
 - **Hardware design agent** (Strovela). Works out schematic logic from datasheets
   and application notes, checks it against the netlist, then reviews the drawn
   schematic and the finished PCB.
