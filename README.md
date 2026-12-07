@@ -21,7 +21,6 @@ Android app and self-hostable server for splitting the costs of trips and
 gatherings with friends: households, guests, share weights, several payers per
 expense, receipt photos. Flutter, FastAPI, PostgreSQL with row-level security.
 AGPL-3.0. Pilot: [dongino.tarava.online](https://dongino.tarava.online)
-<!-- TODO: Cafe Bazaar link once the listing is live -->
 
 **[SwapOS](https://github.com/swapos-dev/swapos)** (early preview, pre-alpha)
 Self-hosted appliance for running AI coding agents on your own server. A daemon
