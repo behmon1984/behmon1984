@@ -16,7 +16,7 @@ My commits carry `Co-Authored-By: Claude` lines. That is how the work gets done.
 
 ## Open source
 
-**[OpenDong](https://github.com/opendong/opendong)** (app name: Dongino)
+**[OpenDong](https://github.com/tarava-online/opendong)** (app name: Dongino)
 Android app and self-hostable server for splitting the costs of trips and
 gatherings with friends: households, guests, share weights, several payers per
 expense, receipt photos. Flutter, FastAPI, PostgreSQL with row-level security.
