@@ -1,6 +1,6 @@
 ### Hi, I'm Behrang
 
-Systems engineer based in Denmark. 18 years across industrial automation, embedded
+Systems engineer based in Tehran, Iran. 18 years across industrial automation, embedded
 hardware, full-stack software and Linux infrastructure. Co-founder and CTO of
 Strovela ApS, the company behind LeakSense, a connected water-leak detector for homes.
 
